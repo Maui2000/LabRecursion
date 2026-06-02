@@ -1,22 +1,27 @@
-#include "turtlec.h"
+void fractalTree(Turtle *t,float length,int depth){
 
-int main(){
+    if(depth==0 || length<5)
+        return;
 
-    TurtleApp *app=
-        turtleAppCreate(
-            800,
-            600,
-            "Fractales"
-        );
+    turtleForward(t,length);
 
-    Turtle *t=
-        turtleAppGetTurtle(app);
+    turtleLeft(t,30);
 
-    turtlePenDown(t);
+    fractalTree(
+        t,
+        length*0.7,
+        depth-1
+    );
 
-    turtleForward(t,100);
+    turtleRight(t,60);
 
-    turtleAppRun(app);
+    fractalTree(
+        t,
+        length*0.7,
+        depth-1
+    );
 
-    return 0;
+    turtleLeft(t,30);
+
+    turtleBackward(t,length);
 }
