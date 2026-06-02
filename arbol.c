@@ -5,6 +5,11 @@ void fractalTree(Turtle *t,float length,int depth){
     if(depth==0 || length<5)
         return;
 
+    if(depth>5)
+        turtleSetColor(t,120,70,20);
+    else
+        turtleSetColor(t,0,200,0);
+
     turtleForward(t,length);
 
     turtleLeft(t,45);
@@ -25,6 +30,11 @@ void fractalTree(Turtle *t,float length,int depth){
 
     turtleLeft(t,45);
 
+    if(depth>5)
+        turtleSetColor(t,120,70,20);
+    else
+        turtleSetColor(t,0,200,0);
+
     turtleBackward(t,length);
 }
 
@@ -34,7 +44,7 @@ int main(){
         turtleAppCreate(
             1000,
             700,
-            "Fractal"
+            "Arbol Fractal"
         );
 
     Turtle *t=
