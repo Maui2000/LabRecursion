@@ -17,10 +17,7 @@ void levy(
         return;
     }
 
-    turtleLeft(
-        t,
-        45
-    );
+    turtleLeft(t,45);
 
     levy(
         t,
@@ -28,10 +25,7 @@ void levy(
         depth-1
     );
 
-    turtleRight(
-        t,
-        90
-    );
+    turtleRight(t,90);
 
     levy(
         t,
@@ -39,17 +33,14 @@ void levy(
         depth-1
     );
 
-    turtleLeft(
-        t,
-        45
-    );
+    turtleLeft(t,45);
 }
 
 int main(){
 
     TurtleApp *app=
         turtleAppCreate(
-            1000,
+            1200,
             700,
             "Levy"
         );
@@ -57,12 +48,19 @@ int main(){
     Turtle *t=
         turtleAppGetTurtle(app);
 
+    turtlePenUp(t);
+
+    turtleBackward(
+        t,
+        400
+    );
+
     turtlePenDown(t);
 
     levy(
         t,
-        300,
-        8
+        400,
+        10
     );
 
     turtleAppRun(app);
