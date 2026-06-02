@@ -53,7 +53,7 @@ int main(){
     fractalTree(
         t,
         120,
-        9
+        10
     );
 
     turtleAppRun(app);
