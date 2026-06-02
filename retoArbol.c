@@ -5,11 +5,14 @@ void fractalTree(Turtle *t,float length,int depth){
     if(depth==0 || length<5)
         return;
 
+    int green =
+    255-(depth*30);
+
     turtleSetColor(
         t,
-        139,
-        69,
-        19
+        50,
+        green,
+        0
     );
 
     turtleForward(t,length);
@@ -63,7 +66,7 @@ int main(){
     fractalTree(
         t,
         120,
-        9
+        10
     );
 
     turtleAppRun(app);
