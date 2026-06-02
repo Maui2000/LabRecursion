@@ -7,23 +7,23 @@ void fractalTree(Turtle *t,float length,int depth){
 
     turtleForward(t,length);
 
-    turtleLeft(t,30);
+    turtleLeft(t,45);
 
     fractalTree(
         t,
-        length*0.7,
+        length*0.8,
         depth-1
     );
 
-    turtleRight(t,60);
+    turtleRight(t,90);
 
     fractalTree(
         t,
-        length*0.7,
+        length*0.8,
         depth-1
     );
 
-    turtleLeft(t,30);
+    turtleLeft(t,45);
 
     turtleBackward(t,length);
 }
@@ -53,7 +53,7 @@ int main(){
     fractalTree(
         t,
         120,
-        7
+        9
     );
 
     turtleAppRun(app);
